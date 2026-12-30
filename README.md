@@ -1,19 +1,37 @@
-# Hi, I'm Sainathan V 👋
+<div align="center">
 
-Final-year **BS (Hons.) Mathematical Sciences & Computing** student focused on **AI/ML engineering**, **deep learning**, and **software systems**.
+<!-- Animated Typing Header -->
+<a href="https://github.com/sainathanv">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Sainathan+V;Building+Efficient+Deep+Learning+Systems;Exploring+LLMs+%26+Computational+Virology;Final-Year+Math+%26+Computing+%7C+India" alt="Typing SVG" />
+</a>
 
-### What I'm Working On
-- **VaxSeer Adaptation:** A computationally efficient two-track deep learning framework for prospective seasonal influenza vaccine strain selection.
-- **SatSandesh:** Contributing to backend development, gateway routes, moderation queues, and reverse proxy routing.
-- **A Day A Problem:** Daily Python problem-solving for SWE & ML interview prep.
+<p>
+  <a href="https://www.linkedin.com/in/sainathanv/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sainathanv.cs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sainathanv.cs%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-### Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+</div>
 
-### Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainathanv/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sainathanv.cs@gmail.com)
+---
+
+### `// system_prompt.md`
+
+```python
+class SainathanV:
+    def __init__(self):
+        self.degree = "BS (Hons.) Mathematical Sciences & Computing"
+        self.focus = [
+            "Deep Learning & PyTorch",
+            "Large Language Models (LLMs)",
+            "Computational Biology / AI for Science",
+            "Scalable Backend Systems",
+        ]
+        self.research = "Two-Track Deep Learning for Seasonal Influenza Vaccine Strain Selection"
+        self.beyond_code = ["Harmonium & Musical Orchestration", "Carnatic/Hindustani Ragas", "Poetry & Drama"]
+
+    def status(self):
+        return "Training models, deriving math on paper, and shipping clean code."
