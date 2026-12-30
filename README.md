@@ -57,8 +57,10 @@ Final-year **BS (Hons.) Mathematical Sciences & Computing** student focused on *
 ### GitHub Stats
 
 <div align="center">
-  <img height="155" src="https://streak-stats.demolab.com?user=sainathanv&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub Streak" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api?username=sainathanv&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sainathanv&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353" alt="Top Languages" />
 </div>
+
 
 <div align="center">
   <sub><i>"Know the wrong to live the right."</i></sub>
