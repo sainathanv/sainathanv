@@ -18,7 +18,7 @@
 
 ---
 
-### `// system_prompt.md`
+### `// sainathanv.md`
 
 ```python
 class SainathanV:
