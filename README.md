@@ -57,10 +57,9 @@ Final-year **BS (Hons.) Mathematical Sciences & Computing** student focused on *
 ### GitHub Stats
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=sainathanv&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sainathanv&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=39d353" />
+  <img height="155" src="https://streak-stats.demolab.com?user=sainathanv&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <sub><i>"First understand the math on paper, then scale the tensors."</i></sub>
+  <sub><i>"Know the wrong to live the right."</i></sub>
 </div>
